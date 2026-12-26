@@ -1,0 +1,48 @@
+
+YOLO26 ALPHADENT - ENVIRONMENT INFORMATION
+===========================================
+
+Operating System:
+Windows-11-10.0.26300-SP0
+
+Python:
+3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]
+
+Python Executable:
+C:\Users\wazsi\AppData\Local\Programs\Python\Python313\python.exe
+
+Processor:
+AMD Ryzen 7 8700F
+
+RAM:
+32 GB
+
+GPU:
+NVIDIA GeForce RTX 3080 Ti
+
+GPU VRAM:
+12.0 GB
+
+PyTorch:
+2.15.0+cu132
+
+TorchVision:
+0.29.1+cu132
+
+CUDA Runtime:
+13.2
+
+CUDA Available:
+True
+
+Ultralytics:
+8.4.233
+
+OpenCV:
+5.1.0
+
+Power Supply:
+850 W
+
+Storage:
+1 TB SSD

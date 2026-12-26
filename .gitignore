@@ -1,0 +1,23 @@
+# ===== Dataset (file besar) =====
+# Abaikan semua isi folder dataset, kecuali file konfigurasi
+02_ORIGINAL_DATASET/*
+!02_ORIGINAL_DATASET/yolo_seg_train.yaml
+
+03_CLEAN_DATASET/*
+!03_CLEAN_DATASET/yolo_seg_train.yaml
+!03_CLEAN_DATASET/alphadent.yaml
+!03_CLEAN_DATASET/cleaning_report.csv
+
+# ===== Folder berisi banyak gambar =====
+# Hasil inferensi test (270 gambar, ~950 MB)
+04_TRAINING_EXPERIMENTS/YOLO26n_Test_Inference/
+
+# ===== Weights per epoch =====
+# Abaikan semua isi folder weights, kecuali best.pt dan last.pt tiap project
+04_TRAINING_EXPERIMENTS/*/weights/*
+!04_TRAINING_EXPERIMENTS/*/weights/best.pt
+!04_TRAINING_EXPERIMENTS/*/weights/last.pt
+
+# Hasil analisis gambar yang terduplikat
+# Punya ...(2) di bagian belakang
+04_TRAINING_EXPERIMENTS/**/* (2).*

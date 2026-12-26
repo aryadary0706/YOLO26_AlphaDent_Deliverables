@@ -1,0 +1,4 @@
+Split,Original Images,Original Labels,Clean Images,Clean Labels,Invalid Annotation Rows Excluded
+Train,1237,1237,1237,1237,31
+Validation,83,83,83,83,1
+Test,135,0,135,0,0

@@ -1,0 +1,33 @@
+split,filename,line_number,class_id,coordinate_count,original_annotation,action
+train,p030_M_31_002.txt,20,5,2,5 0.65442251 0.75794956,Excluded: invalid polygon
+train,p030_M_31_003.txt,7,4,2,4 0.08552632 0.52110746,Excluded: invalid polygon
+train,p082_M_39_003.txt,11,7,2,7 0.62345679 0.40162037,Excluded: invalid polygon
+train,p105_M_44_001.txt,4,7,2,7 0.32272377 0.78385417,Excluded: invalid polygon
+train,p105_M_44_003.txt,5,3,2,3 0.83777006 0.59722222,Excluded: invalid polygon
+train,p114_M_32_007.txt,2,3,2,3 0.63078704 0.66174769,Excluded: invalid polygon
+train,p114_M_32_008.txt,12,0,4,0 0.61863426 0.79832176 0.61863426 0.79890046,Excluded: invalid polygon
+train,p115_F_31_003.txt,9,0,4,0 0.64293981 0.93084491 0.64293981 0.93113426,Excluded: invalid polygon
+train,p117_M_44_003.txt,8,0,4,0 0.28252924 0.74753289 0.28289474 0.74753289,Excluded: invalid polygon
+train,p131_F_31_004.txt,8,0,2,0 0.07264254 0.73958333,Excluded: invalid polygon
+train,p168_M_28_005.txt,9,0,4,0 0.42817982 0.05592105 0.42817982 0.05701754,Excluded: invalid polygon
+train,p171_M_47_007.txt,1,0,4,0 0.79824561 0.73574561 0.79906798 0.73574561,Excluded: invalid polygon
+train,p184_M_47_008.txt,9,0,4,0 0.47002924 0.34895833 0.47112573 0.34895833,Excluded: invalid polygon
+train,p185_F_19_004.txt,10,3,4,3 0.22492284 0.34809028 0.22511574 0.34809028,Excluded: invalid polygon
+train,p185_F_19_004.txt,11,3,2,3 0.22434414 0.34780093,Excluded: invalid polygon
+train,p192_F_29_002.txt,6,0,4,0 0.45061728 0.84606481 0.45081019 0.84606481,Excluded: invalid polygon
+train,p203_F_46_011.txt,1,0,4,0 0.63029971 0.53262061 0.63084795 0.53262061,Excluded: invalid polygon
+train,p206_M_16_006.txt,15,0,4,0 0.38406636 0.42708333 0.38425926 0.42708333,Excluded: invalid polygon
+train,p216_F_41_005.txt,5,3,2,3 0.26871142 0.27806713,Excluded: invalid polygon
+train,p218_M_27_004.txt,12,7,2,7 0.74286265 0.77777778,Excluded: invalid polygon
+train,p234_M_59_008.txt,13,0,4,0 0.25529971 0.77549342 0.25529971 0.77576754,Excluded: invalid polygon
+train,p234_M_59_008.txt,22,0,2,0 0.27869152 0.62719298,Excluded: invalid polygon
+train,p239_F_22_003.txt,2,3,2,3 0.60204475 0.75347222,Excluded: invalid polygon
+train,p239_F_22_003.txt,9,3,2,3 0.69753086 0.76707176,Excluded: invalid polygon
+train,p264_F_27_002.txt,6,0,4,0 0.71315586 0.70920139 0.71334877 0.70920139,Excluded: invalid polygon
+train,p264_F_27_004.txt,6,0,2,0 0.75231481 0.73177083,Excluded: invalid polygon
+train,p264_F_27_004.txt,8,0,2,0 0.75231481 0.69270833,Excluded: invalid polygon
+train,p265_F_48_010.txt,2,0,2,0 0.65374228 0.26302083,Excluded: invalid polygon
+train,p280_M_40_001.txt,3,5,2,5 0.51315789 0.28316886,Excluded: invalid polygon
+train,p286_M_40_004.txt,12,0,2,0 0.43981481 0.52083333,Excluded: invalid polygon
+train,p286_M_40_007.txt,13,0,2,0 0.75925926 0.22395833,Excluded: invalid polygon
+valid,p261_F_31_001.txt,5,0,4,0 0.57272377 0.77864583 0.57291667 0.77864583,Excluded: invalid polygon
